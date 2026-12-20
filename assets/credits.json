@@ -1,0 +1,145 @@
+{
+  "photographs": [
+    {
+      "path": "images/archive-2020.webp",
+      "width": 637,
+      "height": 358,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/archive-collage.webp",
+      "width": 616,
+      "height": 346,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/censored-press.webp",
+      "width": 525,
+      "height": 394,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/constitution-paper.webp",
+      "width": 775,
+      "height": 1033,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/constitutional-chamber.webp",
+      "width": 955,
+      "height": 537,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/founding-document.webp",
+      "width": 775,
+      "height": 1033,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/industrial-warehouse.webp",
+      "width": 773,
+      "height": 516,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/industrial-workers.webp",
+      "width": 913,
+      "height": 685,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/janus-cover.webp",
+      "width": 864,
+      "height": 1080,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/market-district.webp",
+      "width": 1153,
+      "height": 1067,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/monument-2070.webp",
+      "width": 1147,
+      "height": 645,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/paper-texture.webp",
+      "width": 1600,
+      "height": 803,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/printing-press.webp",
+      "width": 1477,
+      "height": 1108,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/public-services.webp",
+      "width": 763,
+      "height": 305,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/revolution-square.webp",
+      "width": 624,
+      "height": 351,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/surveillance-city.webp",
+      "width": 1172,
+      "height": 1070,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    },
+    {
+      "path": "images/underground-1970.webp",
+      "width": 624,
+      "height": 351,
+      "source": "User-supplied reference screenshot (2026-11-17)",
+      "license": "Underlying rights unverified; see assets/README.md",
+      "fictionalVisualReconstruction": true
+    }
+  ],
+  "emblem": {
+    "path": "icons/janus-emblem.svg",
+    "source": "Original code-native geometric artwork created with Codex for this project"
+  },
+  "aiGeneratedRasterImages": false
+}

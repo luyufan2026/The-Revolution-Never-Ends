@@ -1,0 +1,22 @@
+{
+  "provider": "netlify",
+  "project": "THE REVOLUTION NEVER ENDS",
+  "site_id": "ed0a098f-d02b-4970-a160-9f57dedc3561",
+  "site_name": "the-revolution-never-ends",
+  "url": "https://the-revolution-never-ends.netlify.app",
+  "admin_url": "https://app.netlify.com/projects/the-revolution-never-ends",
+  "deploy_id": "6b0cf24d8e2378f5917dec5e",
+  "deploy_url": "https://6b0cf24d8e2378f5917dec5e--the-revolution-never-ends.netlify.app",
+  "status": "ready",
+  "frontend": "dist/",
+  "backend": "Netlify Server / Express + ws",
+  "max_server_instances": 1,
+  "verified_on": "2026-11-29",
+  "verification": {
+    "health": true,
+    "production_wss": true,
+    "two_clients": true,
+    "third_player_denied": true,
+    "full_game_ending": "AMENDMENT"
+  }
+}
